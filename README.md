@@ -14,7 +14,7 @@ Modifications described here can void your warranty or brick your device. Use at
 
 ## 🙏 Credits
 
-- [MobileRead Forums — Kobo section](https://www.mobileread.com/forums/forumdisplay.php?f=220) — the heart of the Kobo hacking community
-- [Nico Verbruggen](https://github.com/nicoverbruggen) — developer tools and contributions to the Kobo ecosystem
 - [KOReader](https://github.com/koreader/koreader) — its developers and contributors
+- [MobileRead Forums — Kobo section](https://www.mobileread.com/forums/forumdisplay.php?f=220) — the heart of the Kobo hacking community
 - [NickelMenu](https://github.com/pgaskin/NickelMenu) — developed by [pgaskin](https://github.com/pgaskin)
+- [Nico Verbruggen](https://github.com/nicoverbruggen) — developer tools and contributions to the Kobo ecosystem
