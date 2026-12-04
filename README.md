@@ -18,7 +18,3 @@ Modifications described here can void your warranty or brick your device. Use at
 - [Niels Verbruggen](https://github.com/nicoverbruggen) — developer tools and contributions to the Kobo ecosystem
 - [KOReader](https://github.com/koreader/koreader) — its developers and contributors
 - [NickelMenu](https://github.com/pgaskin/NickelMenu) — developed by [pgaskin](https://github.com/pgaskin)
-
-## 📄 License
-
-MIT — see [LICENSE](LICENSE).
