@@ -1,4 +1,4 @@
-# 📚 Kobo Toolkit
+# 📚 My Kobo Stuff
 
 A collection of everything I use with my Kobo eReader — configurations, hacks, and screensavers.
 
